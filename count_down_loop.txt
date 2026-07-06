@@ -1,0 +1,15 @@
+Start (grace period on first run)
+    ↓
+Tick every second
+    ↓
+Every tick → ask ActivityMonitor: "is user idle?"
+    → Yes? Reset countdown silently
+    → No? Keep counting
+    ↓
+At 19:00 → fire WARNING event → NotificationManager shows toast
+    ↓
+At 20:00 → check ContextDetector: "should we suppress?"
+    → Yes? Wait and retry every 30 seconds
+    → No? Fire BREAK event → NotificationManager shows dialog
+    ↓
+User responds → reset or snooze → loop restarts

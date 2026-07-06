@@ -1,0 +1,599 @@
+2026-07-02 15:52:54  [Main                ]  INFO  =======================================================
+2026-07-02 15:52:54  [Main                ]  INFO    EyeSaver starting up
+2026-07-02 15:52:54  [Main                ]  INFO  =======================================================
+2026-07-02 15:52:54  [Main                ]  INFO    Version   : 1.0.0
+2026-07-02 15:52:54  [Main                ]  INFO    Script    : C:\Users\chada\Desktop\Projects\IrisRest\eye_saver\eye_saver.py
+2026-07-02 15:52:54  [Main                ]  INFO    Interpreter: C:\Python314\pythonw.exe
+2026-07-02 15:52:54  [Installer           ]  INFO  Registry entry found: "C:\Python314\pythonw.exe" "C:\Users\chada\Desktop\Projects\IrisRest\eye_saver\eye_saver.py"
+2026-07-02 15:52:54  [Installer           ]  INFO  Already registered. Skipping install.
+2026-07-02 15:52:55  [Main                ]  INFO  Starting ActivityMonitor listeners...
+2026-07-02 15:52:55  [ActivityMonitor     ]  INFO  ActivityMonitor started.
+2026-07-02 15:52:55  [Main                ]  INFO  Starting TimerEngine countdown...
+2026-07-02 15:52:55  [TimerEngine         ]  INFO  Grace period started: 300s
+2026-07-02 15:52:55  [TimerEngine         ]  INFO  TimerEngine started.
+2026-07-02 15:52:55  [Main                ]  INFO  Starting TrayIcon on main thread...
+2026-07-02 15:52:55  [Main                ]  INFO  App is running. Right-click the tray icon to control.
+2026-07-02 15:52:55  [Main                ]  INFO  -------------------------------------------------------
+2026-07-02 15:52:55  [TrayIcon            ]  INFO  Tray icon started.
+2026-07-02 15:57:55  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 15:57:55  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 15:57:55  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 15:58:49  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-02 15:58:49  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-02 15:58:49  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-02 16:17:50  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 16:17:50  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 16:18:50  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 16:18:50  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 16:18:50  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 16:18:53  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-02 16:18:53  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-02 16:18:53  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-02 16:37:54  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 16:37:54  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 16:38:54  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 16:38:54  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 16:38:54  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 16:40:16  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-02 16:40:16  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-02 16:40:16  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-02 18:42:34  [ActivityMonitor     ]  INFO  Idle detected: 7271s since last input.
+2026-07-02 18:42:34  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-02 20:40:52  [ActivityMonitor     ]  INFO  Idle detected: 7099s since last input.
+2026-07-02 20:40:52  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-02 20:50:54  [ActivityMonitor     ]  INFO  Idle detected: 560s since last input.
+2026-07-02 20:50:54  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-02 21:09:54  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 21:09:54  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 21:10:54  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 21:10:54  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 21:10:54  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 21:10:57  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-02 21:10:57  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-02 21:10:57  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-02 21:29:58  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 21:29:58  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 21:30:58  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 21:30:58  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 21:30:58  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 21:31:03  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-02 21:31:03  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-02 21:31:03  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-02 21:49:47  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-02 21:49:47  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-02 22:08:47  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 22:08:47  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 22:09:47  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 22:09:47  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 22:09:47  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 22:09:56  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-02 22:09:56  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-02 22:09:56  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-02 22:28:56  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 22:28:56  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 22:29:56  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 22:29:56  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 22:29:56  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 22:29:59  [NotificationManager ]  INFO  User snoozed. Starting snooze countdown.
+2026-07-02 22:29:59  [TimerEngine         ]  INFO  Snooze triggered.
+2026-07-02 22:29:59  [TimerEngine         ]  INFO  Timer restarted: duration=300s, state=SNOOZED
+2026-07-02 22:49:00  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 22:49:00  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 22:50:00  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 22:50:00  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 22:50:00  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 22:50:09  [NotificationManager ]  INFO  User snoozed. Starting snooze countdown.
+2026-07-02 22:50:09  [TimerEngine         ]  INFO  Snooze triggered.
+2026-07-02 22:50:09  [TimerEngine         ]  INFO  Timer restarted: duration=300s, state=SNOOZED
+2026-07-02 23:09:10  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 23:09:10  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 23:10:10  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 23:10:10  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 23:10:10  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 23:10:39  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-02 23:10:39  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-02 23:10:39  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-02 23:29:40  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-02 23:29:40  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-02 23:30:40  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-02 23:30:40  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-02 23:30:40  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-02 23:31:13  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-02 23:31:13  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-02 23:31:13  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-02 23:37:09  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-02 23:37:09  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-02 23:52:29  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-02 23:52:29  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:03:54  [ActivityMonitor     ]  INFO  Idle detected: 385s since last input.
+2026-07-03 00:03:54  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:10:02  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-03 00:10:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:15:02  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:15:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:20:02  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:20:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:25:02  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:25:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:30:02  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:30:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:35:02  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:35:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:40:02  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:40:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:45:02  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:45:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:50:02  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:50:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 00:55:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 00:55:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 01:00:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 01:00:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 01:05:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 01:05:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 01:10:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 01:10:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 01:15:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 01:15:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 01:20:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 01:20:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 01:25:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 01:25:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 01:30:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 01:30:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 03:13:47  [ActivityMonitor     ]  INFO  Idle detected: 6224s since last input.
+2026-07-03 03:13:48  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 07:30:20  [ActivityMonitor     ]  INFO  Idle detected: 15393s since last input.
+2026-07-03 07:30:20  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 07:35:21  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-03 07:35:21  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 10:39:32  [ActivityMonitor     ]  INFO  Idle detected: 11051s since last input.
+2026-07-03 10:39:32  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 10:49:50  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-03 10:49:50  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 11:11:10  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 11:11:10  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 11:12:10  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 11:12:10  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 11:12:10  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 11:12:15  [NotificationManager ]  INFO  User snoozed. Starting snooze countdown.
+2026-07-03 11:12:15  [TimerEngine         ]  INFO  Snooze triggered.
+2026-07-03 11:12:15  [TimerEngine         ]  INFO  Timer restarted: duration=300s, state=SNOOZED
+2026-07-03 11:31:16  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 11:31:16  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 11:32:16  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 11:32:16  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 11:32:16  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 11:32:20  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 11:32:20  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 11:32:20  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 11:51:21  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 11:51:21  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 11:52:21  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 11:52:21  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 11:52:21  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 11:53:12  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 11:53:12  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 11:53:12  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 12:12:13  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 12:12:13  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 12:13:13  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 12:13:13  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 12:13:13  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 12:13:40  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 12:13:40  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 12:13:40  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 12:32:40  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 12:32:40  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 12:33:40  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 12:33:40  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 12:33:40  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 12:34:36  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 12:34:36  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 12:34:36  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 12:53:36  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 12:53:36  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 12:54:36  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 12:54:36  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 12:54:36  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 12:55:06  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 12:55:06  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 12:55:36  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 12:55:36  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 12:56:06  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 12:56:06  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 12:56:36  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 12:56:36  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 12:56:39  [NotificationManager ]  INFO  User snoozed. Starting snooze countdown.
+2026-07-03 12:56:39  [TimerEngine         ]  INFO  Snooze triggered.
+2026-07-03 12:56:39  [TimerEngine         ]  INFO  Timer restarted: duration=300s, state=SNOOZED
+2026-07-03 13:15:40  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 13:15:40  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 13:16:40  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 13:16:40  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 13:16:40  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 13:16:44  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 13:16:44  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 13:16:44  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 13:27:09  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 13:27:09  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 13:49:17  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 13:49:17  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 13:50:17  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 13:50:17  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 13:50:17  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 13:50:39  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 13:50:39  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 13:50:39  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 14:09:39  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 14:09:39  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 14:10:39  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 14:10:39  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 14:10:39  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 14:10:47  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 14:10:47  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 14:10:47  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 14:23:45  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 14:23:45  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 16:30:26  [ActivityMonitor     ]  INFO  Idle detected: 7601s since last input.
+2026-07-03 16:30:26  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 16:43:21  [ActivityMonitor     ]  INFO  Idle detected: 775s since last input.
+2026-07-03 16:43:21  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 17:02:21  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 17:02:21  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 17:03:21  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 17:03:21  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 17:03:21  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 17:03:37  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 17:03:37  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 17:03:37  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 17:22:38  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 17:22:38  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 17:23:38  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 17:23:38  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 17:23:38  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 17:24:23  [NotificationManager ]  INFO  User snoozed. Starting snooze countdown.
+2026-07-03 17:24:23  [TimerEngine         ]  INFO  Snooze triggered.
+2026-07-03 17:24:23  [TimerEngine         ]  INFO  Timer restarted: duration=300s, state=SNOOZED
+2026-07-03 17:43:23  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 17:43:23  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 17:44:23  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 17:44:23  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 17:44:23  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 17:44:53  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 17:44:53  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 17:45:23  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 17:45:23  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 17:45:58  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 17:45:58  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 17:45:58  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 18:04:59  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 18:04:59  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 18:05:59  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 18:05:59  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 18:05:59  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 18:06:08  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 18:06:08  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 18:06:08  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 18:25:08  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 18:25:08  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 18:26:08  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 18:26:08  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 18:26:08  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 18:26:31  [NotificationManager ]  INFO  User snoozed. Starting snooze countdown.
+2026-07-03 18:26:31  [TimerEngine         ]  INFO  Snooze triggered.
+2026-07-03 18:26:31  [TimerEngine         ]  INFO  Timer restarted: duration=300s, state=SNOOZED
+2026-07-03 18:45:32  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 18:45:32  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 18:46:32  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 18:46:32  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 18:46:32  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 18:47:02  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 18:47:02  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 18:47:48  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 18:47:48  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 18:47:48  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 19:06:49  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 19:06:49  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 19:07:49  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 19:07:49  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 19:07:49  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 19:08:16  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 19:08:16  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 19:08:16  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 19:13:18  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-03 19:13:18  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:18:18  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:18:18  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:23:18  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:23:18  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:28:18  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:28:18  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:33:18  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:33:18  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:38:18  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:38:18  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:43:19  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:43:19  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:48:19  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:48:19  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:53:19  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:53:19  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 19:58:19  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 19:58:19  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 20:03:19  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 20:03:19  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 20:16:10  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 20:16:10  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 20:35:10  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 20:35:10  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 20:36:10  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 20:36:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:36:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:36:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:36:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:37:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:37:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:37:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:37:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:38:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:38:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:38:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:38:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:39:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:39:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:39:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:39:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:40:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:40:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:40:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:40:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:41:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:41:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:41:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:41:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:42:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:42:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:42:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:42:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:43:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:43:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:43:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:43:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:44:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:44:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:44:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:44:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:45:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:45:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:45:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:45:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:46:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:46:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:46:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:46:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:47:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:47:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:47:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:47:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:48:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:48:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:48:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:48:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:49:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:49:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:49:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:49:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:50:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:50:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:50:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:50:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:51:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:51:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:51:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:51:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:52:10  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:52:10  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:52:40  [ContextDetector     ]  INFO  Suppressing notification. Fullscreen=False, Media/Game=True
+2026-07-03 20:52:40  [TimerEngine         ]  INFO  Break suppressed (fullscreen/media active). Retrying in 30s.
+2026-07-03 20:53:10  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 20:53:10  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 20:53:30  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 20:53:30  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 20:53:30  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 21:12:31  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 21:12:31  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 21:13:31  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 21:13:31  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 21:13:31  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 21:15:23  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 21:15:23  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 21:15:23  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 21:34:24  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 21:34:24  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 21:35:24  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 21:35:24  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 21:35:24  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 21:35:35  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-03 21:35:35  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-03 21:35:35  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-03 21:54:35  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 21:54:35  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-03 21:55:35  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-03 21:55:35  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-03 21:55:35  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-03 22:06:10  [NotificationManager ]  INFO  User snoozed. Starting snooze countdown.
+2026-07-03 22:06:10  [TimerEngine         ]  INFO  Snooze triggered.
+2026-07-03 22:06:10  [TimerEngine         ]  INFO  Timer restarted: duration=300s, state=SNOOZED
+2026-07-03 22:13:27  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 22:13:27  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 22:18:27  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 22:18:27  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 22:23:28  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 22:23:28  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 22:28:28  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 22:28:28  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 22:45:39  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-03 22:45:39  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 22:50:39  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-03 22:50:39  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 23:02:10  [ActivityMonitor     ]  INFO  Idle detected: 691s since last input.
+2026-07-03 23:02:10  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 23:17:07  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-03 23:17:07  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 23:30:56  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-03 23:30:56  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 23:40:21  [ActivityMonitor     ]  INFO  Idle detected: 565s since last input.
+2026-07-03 23:40:21  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-03 23:59:22  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-03 23:59:22  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 00:00:22  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 00:00:22  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 00:00:22  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 00:00:27  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 00:00:27  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 00:00:27  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 00:09:30  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-04 00:09:30  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 00:17:57  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 00:17:57  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 00:22:57  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 00:22:57  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 00:27:57  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 00:27:57  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 00:36:50  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 00:36:50  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 00:41:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 00:41:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 00:46:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 00:46:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 00:51:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 00:51:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 00:56:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 00:56:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:01:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:01:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:06:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:06:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:11:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:11:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:16:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:16:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:21:51  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:21:51  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:26:52  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:26:52  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:31:52  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:31:52  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:36:52  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:36:52  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:41:52  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:41:52  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 01:46:52  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 01:46:52  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 02:05:53  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 02:05:53  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 02:06:53  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 02:06:53  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 02:06:53  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 02:08:07  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 02:08:07  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 02:08:07  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 02:27:08  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 02:27:08  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 02:28:08  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 02:28:08  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 02:28:08  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 02:29:10  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 02:29:10  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 02:29:10  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 02:48:10  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 02:48:10  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 02:49:10  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 02:49:10  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 02:49:10  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 02:49:45  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 02:49:45  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 02:49:45  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 03:06:43  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-04 03:06:43  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 03:25:44  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 03:25:44  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 03:26:44  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 03:26:44  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 03:26:44  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 03:26:54  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 03:26:54  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 03:26:54  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 03:45:54  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 03:45:54  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 03:46:54  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 03:46:54  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 03:46:54  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 03:48:53  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 03:48:53  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 03:48:53  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 04:07:53  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 04:07:53  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 04:08:53  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 04:08:53  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 04:08:53  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 04:09:37  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 04:09:37  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 04:09:37  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 04:28:37  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 04:28:37  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 04:29:37  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 04:29:37  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 04:29:37  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 04:30:14  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 04:30:14  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 04:30:14  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 04:49:14  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 04:49:14  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 04:50:14  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 04:50:14  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 04:50:14  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 04:50:26  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 04:50:26  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 04:50:26  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 05:09:27  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 05:09:27  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 05:10:27  [TimerEngine         ]  INFO  Countdown complete. Checking context before break.
+2026-07-04 05:10:27  [TimerEngine         ]  INFO  Context clear. Firing break notification.
+2026-07-04 05:10:27  [NotificationManager ]  INFO  Showing break dialog.
+2026-07-04 05:10:50  [NotificationManager ]  INFO  User confirmed break. Resetting timer.
+2026-07-04 05:10:50  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-04 05:10:50  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING
+2026-07-04 05:18:30  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 05:18:30  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 05:23:46  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-04 05:23:46  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 05:32:02  [ActivityMonitor     ]  INFO  Idle detected: 496s since last input.
+2026-07-04 05:32:02  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 07:43:27  [ActivityMonitor     ]  INFO  Idle detected: 7363s since last input.
+2026-07-04 07:43:27  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 12:58:50  [ActivityMonitor     ]  INFO  Idle detected: 18923s since last input.
+2026-07-04 12:58:50  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 13:14:00  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 13:14:00  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 13:21:30  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-04 13:21:30  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 13:33:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 13:33:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 13:38:03  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 13:38:03  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 13:43:04  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 13:43:04  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 13:55:42  [ActivityMonitor     ]  INFO  Idle detected: 301s since last input.
+2026-07-04 13:55:42  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 14:00:42  [ActivityMonitor     ]  INFO  Idle detected: 300s since last input.
+2026-07-04 14:00:42  [TimerEngine         ]  INFO  Idle reset triggered.
+2026-07-04 14:19:43  [TimerEngine         ]  INFO  Warning threshold reached. Firing pre-warning.
+2026-07-04 14:19:43  [NotificationManager ]  INFO  Showing 1-minute warning toast.
+2026-07-04 14:19:54  [TrayIcon            ]  INFO  Pausing timer from tray.
+2026-07-04 14:19:54  [TimerEngine         ]  INFO  TimerEngine stopped.
+2026-07-04 14:19:55  [TimerEngine         ]  INFO  TimerEngine loop exited.
+2026-07-06 23:40:47  [TrayIcon            ]  INFO  Resuming timer from tray.
+2026-07-06 23:40:47  [TimerEngine         ]  INFO  Timer reset to full work duration.
+2026-07-06 23:40:47  [TimerEngine         ]  INFO  Timer restarted: duration=1200s, state=RUNNING

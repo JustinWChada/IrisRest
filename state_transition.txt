@@ -1,0 +1,10 @@
+STOPPED → start() → GRACE (first run only)
+GRACE   → countdown ends → RUNNING
+RUNNING → idle detected  → RUNNING (elapsed resets)
+RUNNING → 19:00 reached  → WARNING
+WARNING → 20:00 reached  → WAITING (if fullscreen) or fires dialog
+WAITING → fullscreen ends → fires dialog
+dialog  → Yes → RUNNING (full reset)
+dialog  → No  → SNOOZED
+SNOOZED → countdown ends → WAITING or fires dialog again
+any     → stop() → STOPPED

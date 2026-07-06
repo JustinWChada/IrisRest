@@ -1,0 +1,5 @@
+pip install pynput pywin32
+pip install plyer
+pip install pystray pillow
+
+#pip install pynput pywin32 pystray pillow plyer - to install them all at once

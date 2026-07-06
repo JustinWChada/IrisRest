@@ -1,0 +1,8 @@
+Part 1 → Config & Constants
+Part 2 → Activity Monitor
+Part 3 → Context Detector  
+Part 4 → Timer Engine
+Part 5 → Notification Manager
+Part 6 → Tray Icon
+Part 7 → Self-Installer (Registry)
+Part 8 → Main Entry Point (wires everything together)
